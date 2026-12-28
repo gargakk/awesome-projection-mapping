@@ -31,6 +31,7 @@ Projection mapping (also called video mapping) is a projection technique used to
 - [MapMap](https://mapmapteam.github.io/) - Open source video mapping software
 - [VPT (Video Projection Tool)](https://hcgilje.wordpress.com/vpt/) - Free multipurpose realtime projection software
 - [Splash](https://gitlab.com/sat-metalab/splash) - Free modular mapping software for distributed setups
+- [KuboShow Live](https://github.com/no3z/KuboShow-Live) - Phone-controlled VJ desk and projection mapping on a 1 GB Raspberry Pi 4, with GLSL shaders, MIDI, OSC and interactive audience participation. GPLv3 code; assets retain their individual licenses.
 
 ### Programming/Creative Coding
 
